@@ -42,3 +42,12 @@ artifacts/**/*.pth
 .ipynb_checkpoints/
 
 dags/exampledag_backup.py
+
+# Generated artifacts and logs
+artifacts/sagemaker_test/
+artifacts/*.jsonl
+artifacts/batch_stats.json
+artifacts/**/*.tar.gz
+
+# Temporary files
+*.log

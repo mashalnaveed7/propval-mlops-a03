@@ -1,6 +1,11 @@
 {
-  "model_version": "1.0.0",
-  "model_family": "Ridge",
+  "r2": 0.8439,
+  "mae": 0.309,
+  "rmse": 0.4608,
+  "eval_rows": 2064,
+  "trained_at": "2026-12-06T07:24:18.389183+00:00",
+  "model_family": "HistGradientBoostingRegressor",
+  "random_state": 42,
   "feature_names": [
     "MedInc",
     "HouseAge",
@@ -11,10 +16,8 @@
     "Latitude",
     "Longitude"
   ],
-  "eval_rows": 2064,
-  "rmse": 0.7222,
-  "mae": 0.5281,
-  "r2": 0.6165,
-  "random_state": 42,
-  "trained_at": "2026-12-05T08:41:30.578094+00:00"
+  "model_version": "2.0.0",
+  "promoted_from": "1.0.0",
+  "promotion_reason": "Held-out R2 >= 0.78 and improvement >= 0.005",
+  "promoted_at": "2026-12-06T07:24:25.566393+00:00"
 }
