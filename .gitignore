@@ -1,0 +1,44 @@
+﻿# Git
+.git/
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Astro and Airflow
+.astro/
+astro/
+logs/
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+webserver_config.py
+airflow_settings.yaml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+.aws/
+
+# Raw datasets
+data/*.csv
+data/**/*.csv
+
+# Trained model binaries
+artifacts/**/*.joblib
+artifacts/**/*.pkl
+artifacts/**/*.pth
+
+# Temporary files
+.DS_Store
+.ipynb_checkpoints/
+
+dags/exampledag_backup.py
